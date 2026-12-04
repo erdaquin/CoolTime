@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COOLTIME</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<main class="clock-case" tabindex="0" aria-label="Digital clock"><div class="display" aria-hidden="true"><div class="status-bar"><div class="weekdays"><span class="weekday">Mo</span><span class="weekday">Tu</span><span class="weekday">We</span><span class="weekday">Th</span><span class="weekday">Fr</span><span class="weekday">Sa</span><span class="weekday">Su</span></div><span class="date-display" aria-label="Date"><span class="date-digit"></span><span class="date-digit"></span><span class="date-slash"></span><span class="date-digit"></span><span class="date-digit"></span></span></div><div class="digit"></div><div class="digit"></div><div class="colon"><span class="period am">AM</span><span class="period pm">PM</span></div><div class="digit"></div><div class="digit"></div></div><time id="accessible-time" class="sr-only"></time></main>
+<aside class="virtual-wheel-panel" aria-label="Virtual scroll wheel"><div class="virtual-wheel-well"><button class="virtual-wheel" type="button" aria-label="Drag vertically to scroll. Click to select."><span class="wheel-grip"></span></button></div></aside>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
